@@ -1,0 +1,165 @@
+export default function VocabularyQuizApp() {
+  const vocabulary = [
+    { word: 'significance', correct: 'tầm quan trọng, ý nghĩa', options: ['tầm quan trọng, ý nghĩa', 'sự di dời', 'đội xe', 'thời gian rảnh'] },
+    { word: 'irrigation', correct: 'sự tưới tiêu', options: ['sự tưới tiêu', 'sự xuống cấp', 'chiến lược', 'hóa thân'] },
+    { word: 'neglect', correct: 'bỏ bê, lơ là', options: ['bỏ bê, lơ là', 'hồi sinh', 'gậy chỉ huy', 'tầng lầu'] },
+    { word: 'utilitarian', correct: 'mang tính thực dụng', options: ['mang tính thực dụng', 'nguyên sơ', 'thập kỷ', 'điêu khắc'] },
+    { word: 'spectacular', correct: 'ngoạn mục, ấn tượng', options: ['ngoạn mục, ấn tượng', 'có hàng cột', 'sự gắn kết', 'mực nước ngầm'] },
+    { word: 'leisure', correct: 'thời gian rảnh, sự thư giãn', options: ['thời gian rảnh, sự thư giãn', 'tuyến đường huyết mạch', 'vận chuyển hàng hóa', 'bãi bỏ'] },
+    { word: 'worship', correct: 'thờ cúng', options: ['thờ cúng', 'tạo điều kiện', 'bị bồi lấp', 'đề xuất'] },
+    { word: 'caste', correct: 'đẳng cấp, giai cấp xã hội', options: ['đẳng cấp, giai cấp xã hội', 'quảng bá', 'liên tục', 'đình nhỏ'] },
+    { word: 'descend', correct: 'đi xuống, hạ xuống', options: ['đi xuống, hạ xuống', 'quyết định', 'tích hợp', 'khảo cổ học'] },
+    { word: 'aquifer', correct: 'tầng chứa nước ngầm', options: ['tầng chứa nước ngầm', 'vật lộn', 'tính nghệ thuật', 'bao gồm'] },
+    { word: 'negotiate', correct: 'thương lượng, đàm phán', options: ['thương lượng, đàm phán', 'sự xuống cấp', 'hình học', 'sự tưới tiêu'] },
+    { word: 'vast', correct: 'rộng lớn', options: ['rộng lớn', 'kiềm chế', 'lao động', 'thờ cúng'] },
+    { word: 'crater', correct: 'hố lớn, miệng núi lửa', options: ['hố lớn, miệng núi lửa', 'chiến lược', 'gậy chỉ huy', 'tích hợp'] },
+    { word: 'pave', correct: 'lát đường', options: ['lát đường', 'tầm quan trọng', 'thập kỷ', 'hồi sinh'] },
+    { word: 'slope', correct: 'nghiêng, dốc', options: ['nghiêng, dốc', 'bổ sung cho nhau', 'vận chuyển hàng hóa', 'điêu khắc'] },
+    { word: 'elaborate', correct: 'công phu, tinh xảo', options: ['công phu, tinh xảo', 'thời trung cổ', 'tuyến đường huyết mạch', 'bao gồm'] },
+    { word: 'storey', correct: 'tầng lầu', options: ['tầng lầu', 'tạo điều kiện', 'có thể quy cho', 'liên tục'] },
+    { word: 'pillar', correct: 'cột trụ', options: ['cột trụ', 'mang tính thực dụng', 'vật lộn', 'đề xuất'] },
+    { word: 'pavilion', correct: 'đình nhỏ, nhà nghỉ', options: ['đình nhỏ, nhà nghỉ', 'thương lượng', 'mực nước ngầm', 'quảng bá'] },
+    { word: 'shelter', correct: 'che chở, bảo vệ', options: ['che chở, bảo vệ', 'thập kỷ', 'nguyên sơ', 'sự gắn kết'] },
+    { word: 'perhaps', correct: 'có lẽ', options: ['có lẽ', 'sự khảo cổ', 'vận tải', 'hình dung'] },
+    { word: 'intricate', correct: 'phức tạp, tinh vi', options: ['phức tạp, tinh vi', 'rộng lớn', 'sự sử dụng', 'bao gồm'] },
+    { word: 'sculpture', correct: 'tác phẩm điêu khắc', options: ['tác phẩm điêu khắc', 'kiềm chế', 'đi xuống', 'thời gian rảnh'] },
+    { word: 'embellish', correct: 'trang trí, tô điểm', options: ['trang trí, tô điểm', 'vật lộn', 'sự cân nhắc', 'cấp thiết'] },
+    { word: 'churn', correct: 'khuấy động, xoáy mạnh', options: ['khuấy động, xoáy mạnh', 'tham vọng', 'mức độ', 'tuyến đường'] },
+    { word: 'derelict', correct: 'bị bỏ hoang', options: ['bị bỏ hoang', 'tích hợp', 'thờ cúng', 'sự khảo cổ'] },
+    { word: 'divert', correct: 'chuyển hướng', options: ['chuyển hướng', 'đình nhỏ', 'mực nước ngầm', 'tính nghệ thuật'] },
+    { word: 'water table', correct: 'mực nước ngầm', options: ['mực nước ngầm', 'quyết định', 'quảng bá', 'sự gắn kết'] },
+    { word: 'silt up', correct: 'bị bồi lấp', options: ['bị bồi lấp', 'nguyên sơ', 'chiến lược', 'rộng lớn'] },
+    { word: 'pristine', correct: 'nguyên sơ, tinh khiết', options: ['nguyên sơ, tinh khiết', 'có lẽ', 'thập kỷ', 'cột trụ'] },
+    { word: 'distinct', correct: 'rõ ràng, khác biệt', options: ['rõ ràng, khác biệt', 'thương lượng', 'điêu khắc', 'đề xuất'] },
+    { word: 'carve', correct: 'chạm khắc', options: ['chạm khắc', 'mức độ', 'tạo điều kiện', 'hình học'] },
+    { word: 'niche', correct: 'hốc tường, vị trí thích hợp', options: ['hốc tường, vị trí thích hợp', 'sự xuống cấp', 'đi xuống', 'lao động'] },
+    { word: 'monument', correct: 'đài tưởng niệm, công trình', options: ['đài tưởng niệm, công trình', 'bãi bỏ', 'sự sử dụng', 'chiến lược'] },
+    { word: 'depict', correct: 'mô tả, khắc họa', options: ['mô tả, khắc họa', 'tích hợp', 'có hàng cột', 'vận tải'] },
+    { word: 'incarnation', correct: 'hóa thân, hiện thân', options: ['hóa thân, hiện thân', 'tuyến đường', 'sự khảo cổ', 'tham vọng'] },
+    { word: 'intricately', correct: 'một cách tinh xảo', options: ['một cách tinh xảo', 'thời trung cổ', 'mức độ', 'rộng lớn'] },
+    { word: 'commission', correct: 'đặt làm, ủy nhiệm', options: ['đặt làm, ủy nhiệm', 'quảng bá', 'có lẽ', 'mực nước ngầm'] },
+    { word: 'aesthetically', correct: 'về mặt thẩm mỹ', options: ['về mặt thẩm mỹ', 'điêu khắc', 'hình học', 'thương lượng'] },
+    { word: 'dramatic', correct: 'kịch tính, ấn tượng mạnh', options: ['kịch tính, ấn tượng mạnh', 'bao gồm', 'cấp thiết', 'đình nhỏ'] },
+  ];
+
+  const [current, setCurrent] = React.useState(0);
+  const [score, setScore] = React.useState(0);
+  const [selected, setSelected] = React.useState(null);
+  const [showAnswer, setShowAnswer] = React.useState(false);
+  const [finished, setFinished] = React.useState(false);
+
+  const currentQuestion = vocabulary[current];
+
+  function handleAnswer(option) {
+    if (showAnswer) return;
+
+    setSelected(option);
+    setShowAnswer(true);
+
+    if (option === currentQuestion.correct) {
+      setScore(score + 1);
+    }
+  }
+
+  function nextQuestion() {
+    if (current + 1 < vocabulary.length) {
+      setCurrent(current + 1);
+      setSelected(null);
+      setShowAnswer(false);
+    } else {
+      setFinished(true);
+    }
+  }
+
+  function restartQuiz() {
+    setCurrent(0);
+    setScore(0);
+    setSelected(null);
+    setShowAnswer(false);
+    setFinished(false);
+  }
+
+  if (finished) {
+    return (
+      <div className="min-h-screen bg-gray-100 flex items-center justify-center p-6">
+        <div className="bg-white rounded-3xl shadow-xl p-10 w-full max-w-xl text-center">
+          <h1 className="text-4xl font-bold mb-6">Hoàn thành bài test</h1>
+          <p className="text-2xl mb-4">
+            Điểm số: <span className="font-bold">{score}/{vocabulary.length}</span>
+          </p>
+          <button
+            onClick={restartQuiz}
+            className="mt-6 px-6 py-3 bg-black text-white rounded-2xl hover:opacity-80 transition"
+          >
+            Làm lại
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-slate-100 to-slate-200 flex items-center justify-center p-6">
+      <div className="bg-white rounded-3xl shadow-2xl w-full max-w-2xl p-8">
+        <div className="flex justify-between items-center mb-6">
+          <h1 className="text-3xl font-bold">Vocabulary Quiz</h1>
+          <div className="text-lg font-semibold">
+            {current + 1}/{vocabulary.length}
+          </div>
+        </div>
+
+        <div className="mb-8">
+          <p className="text-gray-500 mb-2">Chọn nghĩa đúng nhất của từ:</p>
+          <h2 className="text-4xl font-bold text-center py-8">
+            {currentQuestion.word}
+          </h2>
+        </div>
+
+        <div className="grid gap-4">
+          {currentQuestion.options.map((option, index) => {
+            let style = 'border-gray-300 hover:border-black';
+
+            if (showAnswer) {
+              if (option === currentQuestion.correct) {
+                style = 'border-green-500 bg-green-100';
+              } else if (option === selected) {
+                style = 'border-red-500 bg-red-100';
+              }
+            }
+
+            return (
+              <button
+                key={index}
+                onClick={() => handleAnswer(option)}
+                className={`border-2 rounded-2xl p-4 text-left text-lg transition ${style}`}
+              >
+                {option}
+              </button>
+            );
+          })}
+        </div>
+
+        {showAnswer && (
+          <div className="mt-8 flex justify-between items-center">
+            <div>
+              <p className="font-semibold">
+                Đáp án đúng: {currentQuestion.correct}
+              </p>
+            </div>
+
+            <button
+              onClick={nextQuestion}
+              className="px-6 py-3 bg-black text-white rounded-2xl hover:opacity-80 transition"
+            >
+              {current + 1 === vocabulary.length ? 'Kết thúc' : 'Câu tiếp'}
+            </button>
+          </div>
+        )}
+
+        <div className="mt-8 text-center text-gray-600">
+          Điểm hiện tại: {score}
+        </div>
+      </div>
+    </div>
+  );
+}
